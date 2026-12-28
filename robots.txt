@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://calmplanstudio.github.io/calm-tools/sitemap.xml
